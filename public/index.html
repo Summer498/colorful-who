@@ -1,0 +1,35 @@
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カラフル Who さん</title>
+  <meta name="description" content="読み込むたびに色が変わる Who さんを提供する。">
+  <meta name="keywords" content="anonymous icon">
+  <meta name="author" content="Summer498">
+</head>
+
+<body>
+  <h1>カラフル Who さん</h1>
+  <div> API: <a href="./api/who?size=127&color=random&ext=.svg">https://colorful-who.vercel.app/api/who?size=127&color=random&ext=.svg</a>
+  </div>
+  <div style="margin:10px"></div>
+  <div>
+    <img id="random"></img>
+    <img id="red"></img>
+    <img id="green"></img>
+    <img id="blue"></img>
+    <script>
+      const random = document.getElementById("random")
+      random.setAttribute("src", `./api/who?size=127&color=random&ext=.svg`);
+      const red = document.getElementById("red");
+      red.setAttribute("src", `./api/who?size=127&color=f00&ext=.svg`);
+      const green = document.getElementById("green");
+      green.setAttribute("src", `./api/who?size=127&color=0f0&ext=.svg`);
+      const blue = document.getElementById("blue");
+      blue.setAttribute("src", `./api/who?size=127&color=00f&ext=.svg`);
+    </script>
+  </div>
+</body>
+
+</html>
